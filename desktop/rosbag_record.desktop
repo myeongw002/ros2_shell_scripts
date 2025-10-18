@@ -1,0 +1,11 @@
+# File: ~/Desktop/ouster-bag.desktop
+[Desktop Entry]
+Type=Application
+Name=RosBag Record
+Comment=Record ros2 bag with mcap
+Exec=gnome-terminal -- bash -lc "$HOME/scripts/rosbag_record.sh"
+Icon=utilities-terminal
+Terminal=false
+Categories=Development;Robotics;
+StartupNotify=true
+

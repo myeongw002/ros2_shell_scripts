@@ -1,0 +1,13 @@
+# File: ~/Desktop/ouster-driver.desktop
+
+[Desktop Entry]
+Type=Application
+Name=Jpeg
+Comment=Launch Ouster ROS2 driver with terminal
+Exec=gnome-terminal -- bash -lc "/home/antlab/scripts/jpeg.sh"
+Icon=utilities-terminal
+
+Terminal=false
+Categories=Development;Robotics;
+StartupNotify=true
+
